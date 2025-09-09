@@ -1,0 +1,23 @@
+.viewport {
+  width: 50px;
+  height: 60px;            /* exactly one digit slot tall */
+  overflow: hidden;
+  background: #222;
+  border-radius: 8px;
+  margin: 0 4px;
+}
+
+.strip-inner {
+  transition: transform 0.5s ease-in-out;
+}
+
+.slot {
+  width: 100%;
+  height: 60px;            /* match viewport height */
+  line-height: 60px;
+  text-align: center;
+  font-size: 2rem;
+  color: #0f0;
+  background: rgba(0,0,0,0.8);
+  user-select: none;
+}

@@ -1,0 +1,6 @@
+<div class="clock">
+  <app-striped-digit
+    *ngFor="let d of digits; trackBy: trackByIndex"
+    [digit]="d">
+  </app-striped-digit>
+</div>
